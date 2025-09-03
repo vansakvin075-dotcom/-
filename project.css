@@ -1,0 +1,1201 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.content{
+    width: 100%;
+    height: 470vh;
+    position: relative;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.content>.Box{
+    z-index: 1;
+    width:100%;
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    position:fixed;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40%;
+    box-shadow: 0px 1px 10px rgb(67, 67, 67);
+}
+
+.content>.Box>a{
+    color: rgba(0, 0, 0);
+    font-size: 40px;
+    text-decoration: none;
+    font-family: "Moulpali", sans-serif;
+}
+.content>.Box>ul{
+    display: flex;
+    gap: 40px;
+    &>li{
+        list-style-type: none;
+        &>a{
+            font-size: 25px;
+            color: black;
+            align-items: center;
+            text-decoration: none;
+
+        }   
+    }
+}
+
+.content>.Box2{
+    width: 100%;
+    height: 100vh;
+    background-image: url('https://i.pinimg.com/originals/64/78/49/647849d8943d677da211765db7a6ec0e.gif');
+    background-repeat: repeat;
+    background-size: cover;
+    padding-top: 150px;
+    display: flex;
+    justify-content: center;
+}
+@keyframes anime{
+    from{
+        transform: translateY(400px);
+    }to{
+        transform: rotateY(0px);
+    }
+}
+.content>.Box2>.text{
+    flex-direction: column;
+    &>h1{
+        text-align: center;
+        color: rgb(0, 0, 0);
+        font-size: 40px;
+        animation: anime 2s ease;
+        font-family: "Moulpali", sans-serif;
+    }
+    &>h4{
+        text-align: center;
+        color: rgb(0, 0, 0)e;
+        font-size: 20px;
+        animation: anime 2s ease;
+        font-family: "Moulpali", sans-serif;
+    }
+
+    &>.minibox{
+        display: flex;
+        margin-left: 35%;
+        width: 150px;
+        height: 50px;
+        background-color: 0;
+        border: 1px solid rgb(225, 218, 218 ,0.8);
+        border-radius: 20px;
+        transition: all 0.8s ease-in-out;
+        animation: anime 2s ease;
+        &>a{
+            font-family: "Moulpali", sans-serif;
+            width: 150px;
+            height: 60px;
+            text-decoration: none;
+            margin-left: 30px;
+            margin-top: 10px;
+            color: rgb(0, 0, 0);
+        }
+        &:hover{
+            width: 150px;
+            height: 50px;
+            box-shadow: 0px 5px 16px rgba(90, 90, 90, 0.5);
+        }
+    }
+
+    &>.minibox1{
+        margin-left: 45%;
+        margin-top: 40px;
+        width: 40px;
+        height: 80px;
+        border: 1px solid rgb(225, 218, 218 ,0.8);
+        border-radius: 20px;
+        display: flex;
+        justify-content: center; 
+        animation: anime 2s ease;
+        &>.minibox2{
+            width: 10px;
+            height: 10px;
+            border-radius: 50px;
+            background-color: aliceblue;
+            animation: a 2.3s infinite;
+            
+        }
+    }
+}
+@keyframes a{
+    from{
+        transform: translateX(0px);
+    }to{
+        transform: translateY(60px);
+    }
+}
+
+.content>.Box3{
+    width: 100%;
+    height: 100vh;
+    padding-top: 3%;
+    &>.minibox{
+        width: 100%;
+        height: 100vh;
+        background-color: rgb(250, 245, 250);
+        &>.text>h1{
+            text-align: center;
+            font-size: 50px;
+            color:  rgba(50, 10, 88);
+            padding-top: 70px;
+            font-family: "Moulpali", sans-serif;
+        }
+        &>.text>hr{
+            margin: auto;
+            width: 10%;
+            height: 10px;
+            background-color:  rgba(50, 10, 88);
+            border-radius: 30px;
+        }
+    }
+}
+
+.content>.Box3>.minibox>.option{
+    display: flex;
+    gap: 20px;
+    padding-left: 150px;
+    padding-top: 100px;
+    &>img{
+        width: 400px;
+        height: 400px;
+        border-radius: 40px;
+        box-shadow: 4px 5px 15px;
+        animation: anime2 2s ease;
+    }
+    &>.contented{
+        flex-direction: column;
+        padding-left: 150px;
+        animation: anime1 2s ease;
+        &>h3{
+        margin-top: -40px;
+        font-size: 30px;
+        }
+
+        &>p{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        &>.allbox1{
+            display: flex;
+            gap: 40px;
+
+            &>.box1{
+                margin-top: 30px;
+                width: 150px;
+                height: 50px;
+                border-radius: 30px;
+                border: 1px solid rgb(161, 161, 246);
+                background-color: rgb(255, 255, 255);
+                transition: all 0.15s ease-in-out;
+            &>p{
+                width: 150px;
+                height: 50px;
+                text-align: center;
+                padding-top: 15px;
+                color: blue;
+                &:hover{
+                    transform: scale(18px);
+                    color: rgb(255, 255, 255);
+                    font-size: 18px;
+                    }
+                }
+                &:hover{
+                    transform: scale(1.1);
+                    background-color: blue;
+                }
+            }
+            &>.box2{
+                margin-top: 30px;
+                width: 200px;
+                height: 50px;
+                border-radius: 30px;
+                border: 1px solid rgb(161, 161, 246);
+                background-color: rgb(255, 255, 255);
+                transition: all 0.15s ease-in-out;
+                    &>p{
+                        width: 200px;
+                        height: 50px;
+                        text-align: center;
+                        padding-top: 15px;
+                        color: blue;
+                            &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 18px;
+                                }
+                        }
+                &:hover{
+                    transform: scale(1.1);
+                    background-color: blue;
+                }
+            }
+            &>.box3{
+                margin-top: 30px;
+                width: 200px;
+                height: 50px;
+                border-radius: 30px;
+                border: 1px solid rgb(161, 161, 246);
+                background-color: rgb(255, 255, 255);
+                transition: all 0.15s ease-in-out;
+                    &>p{
+                        width: 200px;
+                        height: 60px;
+                        text-align: center;
+                        padding-top: 15px;
+                        color: blue;
+                            &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 18px;
+                                }
+                        }
+                &:hover{
+                    transform: scale(1.1);
+                    background-color: blue;
+                }
+            }
+        }
+        &>.allbox2{
+            display: flex;
+            gap: 40px;
+                &>.box4{
+                    margin-top: 30px;
+                    width: 200px;
+                    height: 50px;
+                    border-radius: 30px;
+                    border: 1px solid rgb(161, 161, 246);
+                    background-color: rgb(255, 255, 255);
+                    transition: all 0.15s ease-in-out;
+                    &>p{
+                        width: 200px;
+                        height: 50px;
+                        text-align: center;
+                        padding-top: 15px;
+                        color: blue;
+                            &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 18px;
+                            }
+                        }
+                    &:hover{
+                        transform: scale(1.1);
+                        background-color: blue;
+                    }
+                }
+                &>.box5{
+                    margin-top: 30px;
+                    width: 200px;
+                    height: 50px;
+                    border-radius: 30px;
+                    border: 1px solid rgb(161, 161, 246);
+                    background-color: rgb(255, 255, 255);
+                    transition: all 0.15s ease-in-out;
+                    &>p{
+                        width: 200px;
+                        height: 50px;
+                        text-align: center;
+                        padding-top: 15px;
+                        color: blue;
+                            &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 18px;
+                                }
+                            }
+                    &:hover{
+                        transform: scale(1.1);
+                        background-color: blue;
+                    }
+                }
+                >.box6{
+                    margin-top: 30px;
+                    width: 200px;
+                    height: 50px;
+                    border-radius: 30px;
+                    border: 1px solid rgb(161, 161, 246);
+                    background-color: rgb(255, 255, 255);
+                    transition: all 0.15s ease-in-out;
+                    &>p{
+                        width: 200px;
+                        height: 50px;
+                        text-align: center;
+                        padding-top: 15px;
+                        color: blue;
+                            &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 18px;
+                                }
+                            }
+                    &:hover{
+                        transform: scale(1.1);
+                        background-color: blue;
+                    }
+            }
+        }
+    }
+}
+@keyframes anime1{
+    from{
+        transform: translateX(300px);
+    }to{
+        transform: translateY(0px);
+    }
+}
+@keyframes anime2{
+    from{
+        transform: translateX(-300px);
+    }to{
+        transform: translateY(0px);
+    }
+}
+
+.content>.Box4{
+    width: 100%;
+    height: 150vh;
+    padding-top: 35px;
+    background-color: rgb(255, 255, 255);
+    &>hr{
+        margin: auto;
+        width: 40%;
+        height:1%;
+        border-radius: 20px;
+        background: linear-gradient(90deg,rgba(149, 77, 163, 1) 0%, rgba(255, 196, 252, 1) 100%);
+        }
+        &>.option{
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+            gap: 100px;
+            &>.box1{
+                margin-left: 100px;
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.8s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0  rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 50px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.D{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+
+                }
+                &:hover{
+                    transform: translateY(-30px) ;
+                    box-shadow: 2px 2px 10px;
+                }
+            }
+            &>.box2{
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.9s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0  rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    height: 238px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 70px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 70px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 70px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.D{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+
+                }
+                &:hover{
+                    transform: translateY(-30px) ;
+                    box-shadow: 2px 2px 10px;
+                }
+                
+            }
+             &>.box3{
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.9s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0 rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    height: 238px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 70px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 70px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 70px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.D{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+
+                }
+                &:hover{
+                    transform: translateY(-30px) ;
+                    box-shadow: 2px 2px 10px;
+
+            }
+                
+        }
+    }
+     &>.option1{
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+            gap: 0px;
+            &>.box1{
+                margin-left: 100px;
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.8s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0  rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 80px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 80px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 50px;
+                        height: 20px;
+                        background-color:  rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 50px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                            }
+                        }
+                        &:hover{
+                            width: 50px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                }
+                &:hover{
+                    transform: translateY(-30px) ;
+                    box-shadow: 2px 2px 10px;
+                }
+            }
+            &>.box2{
+                margin-left: 100px;
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.8s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0  rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 80px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 80px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 100px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 100px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 100px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                }
+                &:hover{
+                transform: translateY(-30px) ;
+                box-shadow: 2px 2px 10px;
+                }
+            }
+            &>.box3{
+                margin-left: 100px;
+                width: 300px;
+                height: 400px;
+                background-color: rgb(255, 255, 255);
+                box-shadow: 1px 1px 10px;
+                border-radius: 30px;
+                transition: all 0.8s ease-in-out;
+                &:hover>img{
+                    filter: opacity(0.8) drop-shadow(0 0 0  rgb(75, 75, 75));
+                }
+                &>img{
+                    width: 300px;
+                    height: 196px;
+                    border-radius: 30px 30px 0px 0px;
+                }
+                &>h1{
+                    text-align: center;
+                    font-size: 20px;
+                }
+                &>p{
+                    padding: 20px;
+                    text-align: center;
+                    font-size: 10px;
+                }
+                &>.mini{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    padding-top: 0px;
+                    &>.A{
+                        width: 80px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.B{
+                        width: 80px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 80px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 80px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                    &>.C{
+                        width: 100px;
+                        height: 20px;
+                        background-color: rgb(207, 207, 207);
+                        border-radius: 20px;
+                        transition: all 0.15s ease-in-out;
+                        &>p{
+                            width: 100px;
+                            height: 20px;
+                            text-align: center;
+                            margin-top: 5px;
+                            font-size: 10px;
+                             &:hover{
+                                transform: scale(18px);
+                                color: rgb(255, 255, 255);
+                                font-size: 10px;
+                                }
+                        }
+                        &:hover{
+                            width: 100px;
+                            height: 20px;
+                            background-color: blue;
+                        }
+                    }
+                }
+                &:hover{
+                transform: translateY(-30px) ;
+                box-shadow: 2px 2px 10px;
+                }
+            }
+        }
+}
+
+.content>.Box4>h1{
+    padding-top: 70px;
+    text-align: center;
+    font-size: 60px;
+    color:  rgba(50, 10, 88);
+}
+
+.content>.Box5{
+    width: 100%;
+    height: 100vh;
+    background-image: url('https://i.pinimg.com/originals/9c/a4/1e/9ca41edddc0bb525ac8237cb2dd21847.gif');
+    background-repeat: repeat;
+    background-size: cover;
+    &>.text{
+        width: 100%;
+        height: 25%;
+        padding-top: 120px;
+        &>h1{
+            text-align: center;
+            color: rgb(255, 255, 255);
+            font-family: "Moulpali", sans-serif;
+        }
+        &>p{
+            text-align: center;
+            color: rgb(255, 255, 255);
+            font-family: "Moulpali", sans-serif;
+        }
+    }
+    &>form{
+        width: 60%;
+        height: 70vh;
+        padding-top: 70px;
+        margin: 30px  auto;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(5,1fr);
+        &>.Name{
+            grid-area: 1/1/2/2;
+            padding: 20px;
+            &>input{
+                border: 2px none solid;
+                &:focus{
+                    outline: none;
+                    border: 2px blue  solid;
+                }
+            }
+        }
+        &>.Gmail{
+            grid-area: 1/2/2/3;
+            padding: 20px;
+            &>input{
+                border: 2px none solid;
+                &:focus{
+                    outline: none;
+                    border: 2px blue  solid;
+                }
+            }
+        }
+        &>.Subject{
+            grid-area: 2/1/3/3;
+            padding: 20px;
+            &>input{
+                border: 2px none solid;
+                &:focus{
+                    outline: none;
+                    border: 2px blue  solid;
+                }
+            }
+        }
+        &>.message{
+            grid-area: 3/1/5/3;
+            padding: 20px;
+            &>textarea{
+                border: 2px none solid;
+                &:focus{
+                    outline: none;
+                    border: 2px blue  solid;
+                }
+            }
+        }
+        &>.Send{
+            grid-area: 5/1/6/3;
+            padding: 20px;
+        }
+    }
+}
+.content>.Box6{
+    width: 100%;
+    height: 20vh;
+    background-color: blue;
+}
